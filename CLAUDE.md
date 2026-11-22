@@ -14,7 +14,7 @@ his PC (which hosts the server).
 - Shaders (Eclipse, via Oculus 1.6.11 or newer) are optional and off by default on the laptop. Never put the shader
   zip in the pack; each machine installs it.
 - Every pack change updates `docs/modlist.md` (and `docs/design.md` if a decision changes) in the same commit.
-- Never commit jars, saves, `options.txt` or keys. Notes and plans go in the vault, not here.
+- Never commit jars, saves, `options.txt` or keys. Plans go in `docs/`; Ben's to-dos are Beacon items.
 
 ## Where things are
 - `docs/design.md`: version choice, laptop/PC profiles, Alex's Mobs, progression.
