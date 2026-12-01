@@ -4,7 +4,7 @@
 - A pack for Ben and Sarah (maybe others later) that mixes tech progression (Ben liked GregTech New Horizons) with a
   cozy base (Sarah's earlier pack: farming, food, Botania, exploration, pets).
 - Non-linear, normal Create progression: no quests and no recipe locks (Ben, 2026-11-03).
-- Runs on the work laptop (8 GB total RAM) and the PC. Shaders (Eclipse) optional.
+- Runs on the laptop (8 GB total RAM) and the PC. Shaders (Eclipse) optional.
 
 ## Decisions
 - **Focus: Create + Alex's Mobs (Ben, 2026-11-03).** One creature mod only, so no Cobblemon. This fixes the version.
