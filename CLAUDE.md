@@ -1,7 +1,7 @@
 # minecraft-pack: Ben and Sarah's modpack (Create + Alex's Mobs + cozy base, built with packwiz, played in Prism)
 
 Target: Minecraft 1.20.1 on Forge, focused on Create (tech) and Alex's Mobs (creatures); Alex's mods are the creature side, so no
-Cobblemon. See `docs/design.md`. Must run on Ben's work laptop (8 GB RAM total, so about 4 to 5 GB for the game) and
+Cobblemon. See `docs/design.md`. Must run on Ben's laptop (8 GB RAM total, so about 4 to 5 GB for the game) and
 his PC (which hosts the server).
 
 ## Rules
