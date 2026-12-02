@@ -45,7 +45,7 @@ GitHub caches `main` for a few minutes after a push. To test a commit at once, p
 7. No pre-generation (Ben, 2026-11-07): chunks generate as you explore. Chunky stays on the server if that changes.
 
 ## Server settings (only in `C:\MinecraftServer`, not in the pack)
-- Ops: Ben is `Thunder_Tiki` (not `thundertiki`, a different account), Sarah is `s0ulta`. Op from the server
+- Ops: Ben and Sarah (their account names are in the server's `ops.json`, not here: this repo is public). Op from the server
   window: `op <name>`.
 - `server.properties`: `allow-flight=true` (jetpacks and dragons).
 - `config/simplebackups-common.toml`: `timer = 30`, `backupsToKeep = 40`. Backups go to `simplebackups/`,
@@ -70,8 +70,6 @@ Checklist for a new server computer; each line says where it lives and how to re
 7. **Timelapse renders (not scheduled):** `C:\MinecraftServer\timelapse\` (BlueMap 5.3 CLI, config, frames) and
    the venv `%USERPROFILE%\venvs\mc-timelapse` (Pillow). See `docs/timelapse.md`.
 8. **Clients:** Prism instance `BenAndSarah-1.20.1` with the packwiz pre-launch command (Prism client section).
-9. **Test copy:** `C:\MinecraftServer-test` (worldgen test of 2026-11-07, ports 25566/8101) can be deleted.
-
 ## Web map (BlueMap, server only)
 - Open `http://desktop:8100` on any Tailscale device while the server runs.
   JourneyMap's own web map only runs inside a game client, so it is not used.
