@@ -4,7 +4,7 @@ Each frame is one Simple Backups zip rendered by the BlueMap 5.3 CLI (Java 17; t
 stitched into a top-down PNG, 1 pixel per block, 3000 x 3000 around 0,0 (`--radius`).
 
 - Script: `tools/timelapse/render_backup.py [zip]` (newest backup if none; skips a date already rendered). Run it with
-  `C:\Users\Benjamen\venvs\mc-timelapse\Scripts\python.exe -I` (Pillow is installed there).
+  `%USERPROFILE%\venvs\mc-timelapse\Scripts\python.exe -I` (Pillow is installed there).
 - Machine files (not in the repo): `C:\MinecraftServer\timelapse\` holds the CLI jar, `config/` (absolute paths,
   hires layer not saved, `accept-download: true`), `data/` (Minecraft client jar), `frames/` (the output).
 - Modded blocks: the script hard-links the server's `mods/*.jar` into `config/packs` before each render.

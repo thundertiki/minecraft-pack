@@ -1,7 +1,7 @@
 """Render one world backup with the BlueMap CLI and save a dated top-down frame for a timelapse.
 
 Usage (Pillow lives in the venv):
-  C:\\Users\\Benjamen\\venvs\\mc-timelapse\\Scripts\\python.exe -I tools/timelapse/render_backup.py [backup.zip] [--radius 1500]
+  %USERPROFILE%\\venvs\\mc-timelapse\\Scripts\\python.exe -I tools/timelapse/render_backup.py [backup.zip] [--radius 1500]
 Without a zip it renders the newest Simple Backups zip. See docs/timelapse.md.
 """
 import argparse, glob, os, re, shutil, subprocess, sys, zipfile
