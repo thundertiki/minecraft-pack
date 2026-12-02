@@ -40,8 +40,8 @@ GitHub caches `main` for a few minutes after a push. To test a commit at once, p
    ```
 5. Run `start.bat` once; it stops at the EULA. Set `eula=true` in `eula.txt`, run it again. Allow Java on private
    networks when Windows asks.
-6. Join from clients at the PC's LAN IP or its Tailscale name (port 25565). Ben's PC: LAN `10.10.1.135`, Tailscale
-   `100.112.253.99` or `desktop`.
+6. Join from clients at the PC's LAN IP or its Tailscale name (port 25565). Ben's PC: its home-network
+   address, or the Tailscale name `desktop`.
 7. No pre-generation (Ben, 2026-11-07): chunks generate as you explore. Chunky stays on the server if that changes.
 
 ## Server settings (only in `C:\MinecraftServer`, not in the pack)
@@ -59,8 +59,8 @@ Checklist for a new server computer; each line says where it lives and how to re
    `server.properties`, `eula.txt`): steps under PC server. Move the `world` folder (or restore the newest backup).
 3. **Firewall:** inbound rule "Minecraft Server 25565" (TCP, Private) and Windows' allow rule for Temurin's
    `java.exe` (Windows asks on first start).
-4. **Tailscale:** the server and web map are reached at the PC's Tailscale IP `100.112.253.99`. A new PC gets a new
-   IP: update `config/bluemap/webserver.conf` `ip:` and this file.
+4. **Tailscale:** the server and web map are reached at the PC's Tailscale IP (kept in Ben's private
+   machine notes: this repo is public). A new PC gets a new IP: update `config/bluemap/webserver.conf` `ip:` and those notes.
 5. **BlueMap web map:** server mod plus `config/bluemap/` (section above).
 6. **Backups:** Simple Backups (in the pack) writes `C:\MinecraftServer\simplebackups`; Google Drive for desktop
    backs that folder up. The scheduled task **"Minecraft backup archive"** (hourly copy of every zip to
@@ -68,14 +68,14 @@ Checklist for a new server computer; each line says where it lives and how to re
    console window each hour). Nothing archives the zips now. `tools/backup-archive/` is still in the repo if it's
    ever wanted again (its `powershell.exe` action needs a hidden launcher to avoid the flash).
 7. **Timelapse renders (not scheduled):** `C:\MinecraftServer\timelapse\` (BlueMap 5.3 CLI, config, frames) and
-   the venv `C:\Users\Benjamen\venvs\mc-timelapse` (Pillow). See `docs/timelapse.md`.
+   the venv `%USERPROFILE%\venvs\mc-timelapse` (Pillow). See `docs/timelapse.md`.
 8. **Clients:** Prism instance `BenAndSarah-1.20.1` with the packwiz pre-launch command (Prism client section).
 9. **Test copy:** `C:\MinecraftServer-test` (worldgen test of 2026-11-07, ports 25566/8101) can be deleted.
 
 ## Web map (BlueMap, server only)
-- Open `http://100.112.253.99:8100` (or `http://desktop:8100`) on any Tailscale device while the server runs.
+- Open `http://desktop:8100` on any Tailscale device while the server runs.
   JourneyMap's own web map only runs inside a game client, so it is not used.
-- `config/bluemap/webserver.conf`: `ip: "100.112.253.99"`, so it listens only on Tailscale (not the LAN). No
+- `config/bluemap/webserver.conf`: `ip:` is the PC's Tailscale IP, so it listens only on Tailscale (not the LAN). No
   firewall rule needed: Windows already allows Temurin 17's `java.exe` inbound.
 - `config/bluemap/core.conf`: `accept-download: true` (BlueMap downloads Minecraft's client jar under Mojang's EULA
   for textures), `render-thread-count: 2` (the PC also runs HA and Jellyfin).
