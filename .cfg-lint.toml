@@ -1,0 +1,9 @@
+# cfg-lint settings for this repo (keys: cfgdocs.py in claude-config). Having this file enrolls the repo.
+ignore = [
+  "META-INF/mods.toml",                # a file inside each mod jar
+  # files in the server's own folder, not in the pack
+  "config/simplebackups-common.toml",
+  "config/bluemap/",
+  "config/bluemap/webserver.conf",
+  "config/bluemap/core.conf",
+]

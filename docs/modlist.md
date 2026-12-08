@@ -1,4 +1,6 @@
-# Modlist: Minecraft 1.20.1, Forge, Create + Alex's Mobs (proposed 2026-11-03)
+# Modlist: Minecraft 1.20.1, Forge, Create + Alex's Mobs
+
+Every mod in the pack or considered for it: slug, version, role, risk. Read before adding, removing or swapping a mod.
 
 Decision from Ben (2026-11-03): focus on **Create** (tech) and **Alex's Mobs** (creatures); one creature mod only, so
 no Cobblemon. That settles the version at **1.20.1 Forge** (official Alex's Mobs and the widest Create add-on pool).
@@ -137,7 +139,7 @@ All four moved into the pack on 2026-11-07 (AE2 with `guideme` 20.1.15). AE2 wor
 chunks only.
 | Slug | Found | Notes |
 |---|---|---|
-| `create-tweaked-controllers` | 1.2.7 | Gamepad control for contraptions. Not in the pack (moved from Tier 1, 2026-11-07). |
+| `create-tweaked-controllers` | 1.2.7 | Gamepad control for contraptions. Moved from Tier 1. |
 | `create-encased` | 1.8-ht2 | More encased machinery. |
 | `create-bits-n-bobs` | 0.0.41 | Extra building/utility blocks. |
 | `ae2` | 15.4.12 | Applied Energistics 2 storage/autocrafting. |

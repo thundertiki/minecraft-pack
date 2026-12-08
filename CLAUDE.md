@@ -10,7 +10,7 @@ his PC (which hosts the server).
   required dependencies itself, except ones a mod declares only inside its jar: after adding mods, start the server
   once and check for `Missing or unsupported mandatory dependencies` (see `docs/modlist.md`).
 - Every mod must have a build for the chosen Minecraft version and loader before it is added. Check the Modrinth API, never guess.
-  Version/loader check: `docs/modlist.md` has the slug and the version found on 2026-11-02.
+  Version/loader check: `docs/modlist.md` has the slug and the version found.
 - Shaders (Eclipse, via Oculus 1.6.11 or newer) are optional and off by default on the laptop. Never put the shader
   zip in the pack; each machine installs it.
 - Every pack change updates `docs/modlist.md` (and `docs/design.md` if a decision changes) in the same commit.

@@ -1,4 +1,6 @@
-# Design (updated 2026-11-03, for Opus review)
+# Design
+
+What the pack is for and why it is built this way. Read before changing the version, the mod mix, a machine's profile or progression.
 
 ## Goals
 - A pack for Ben and Sarah (maybe others later) that mixes tech progression (Ben liked GregTech New Horizons) with a
@@ -13,7 +15,7 @@
   Sarah's old list still exists. Shaders: Embeddium + Oculus 1.8.0 (Eclipse needs Iris or Oculus 1.6.11 or newer).
   Trade-off: no 1.21 vanilla content (trial chambers, mace, Crafter); unofficial backports exist.
 - **Create as the tech base, not GregTech.** Lighter on RAM, visual, non-linear. For GTNH-style depth, `create-tfmg` (The
-  Factory Must Grow: steel, oil, engines) is in Tier 1 (Ben, 2026-11-03); AE2 stays optional Tier 2;
+  Factory Must Grow: steel, oil, engines) is in Tier 1 (Ben, 2026-11-03); AE2 (Tier 2) is in the pack too;
   Mekanism dropped.
 - **Custom pack instead of ATM10 / Enigmatica 10 / StoneBlock 4.** ATM10 lists 8 GB RAM minimum; none fits the
   laptop or this Create + cozy mix. Create-first packs to study for pacing: Create: Above and Beyond, Create: Astral.
@@ -27,16 +29,16 @@ on her own PC.
 
 | | Laptop (8 GB total) | PC |
 |---|---|---|
-| Game RAM | 4 to 5 GB | 5 GB (PC has 16 GB and also hosts the server, HA VM, Jellyfin) |
+| Game RAM | 4 to 5 GB | 5 GB (the PC also hosts the server, HA VM, Jellyfin) |
 | Render distance | 8 to 10 | 12 to 16 |
-| Shaders | off; if wanted, MakeUp Ultra Fast | Complementary Reimagined (or Eclipse) |
-| Optional heavy mods | off | Tier 2 on |
+| Shaders | off; if wanted, MakeUp Ultra Fast | Photon |
+
 Same pack for both; only Prism instance settings differ. If a mod is too heavy for the laptop, drop it from the pack.
 Laptop hardware: Ryzen 5 7535U with integrated Radeon graphics, which reserves 2 GB of the 8 GB as video memory.
 
-## Shaders (2026-11-03; zips installed per machine, never in the pack)
-- PC: Complementary Reimagined r5.9.3 (vanilla look, good mod support); Complementary Unbound or BSL for a
-  stronger look; Eclipse if Ben still wants it.
+## Shaders (zips installed per machine, never in the pack)
+- PC: Photon v1.4 is in use (`setup.md`). Alternatives: Complementary Reimagined r5.9.3 (vanilla look, good mod
+  support); Complementary Unbound or BSL for a stronger look; Eclipse if Ben still wants it.
 - Laptop: off by default. If wanted, MakeUp Ultra Fast 9.6 on a low preset; Complementary Reimagined on its Potato
   profile is the fallback.
 - Test moving Create contraptions with the shader on before settling on one.
@@ -60,7 +62,7 @@ Embeddium.
   is not enough (stacking works with TerraBlender generation weights, but biomes get rarer).
 - YUNG's structure mods, Lootr, and Better Village (Sarah's pick) or the CT Overhauled Village alternative.
 
-## Settled in the 2026-11-03 review
+## Settled
 - Keep both ore mods: Create Ore Excavation (vein drills) and Ore Excavation (vein mining) do different jobs.
 - Botania and Pam's HarvestCraft 2 are Sarah's non-negotiables (2026-11-03). Pam's crops and trees come from
   CurseForge; food core and extended from Modrinth. Pam's sits alongside Farmer's Delight and Central Kitchen.

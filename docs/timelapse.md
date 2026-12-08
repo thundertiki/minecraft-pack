@@ -1,5 +1,7 @@
 # World timelapse (BlueMap renders of backups)
 
+How the world timelapse is rendered from backups. Read before rendering frames or changing the script.
+
 Each frame is one Simple Backups zip rendered by the BlueMap 5.3 CLI (Java 17; the 5.29 CLI needs Java 25) and
 stitched into a top-down PNG, 1 pixel per block, 3000 x 3000 around 0,0 (`--radius`).
 
