@@ -12,7 +12,7 @@ GitHub caches `main` for a few minutes after a push. To test a commit at once, p
 
 ## Prism client (laptop, Ben's PC, Sarah's PC)
 1. Create an instance: Minecraft 1.20.1, Forge 47.4.28. Memory: 4 to 5 GB on the laptop, 8 GB on a PC with 24 GB
-   or more. Ben's PC (DESKTOP-T95IN58, 16 GB, RTX 2070 Super) also runs the server, HA VM and Jellyfin, so its
+   or more. Ben's PC (DESKTOP-T95IN58, RTX 2070 Super) also runs the server, HA VM and Jellyfin, so its
    instance `BenAndSarah-1.20.1` (set up 2026-11-03) uses 5 GB max, 2 GB min.
    Java: point the instance at a Java 17 (Java path in instance settings). Ben's PC uses Temurin 17
    (`winget install EclipseAdoptium.Temurin.17.JDK`), which does not go first on PATH (Java 21 stays the default).
@@ -29,7 +29,7 @@ GitHub caches `main` for a few minutes after a push. To test a commit at once, p
 2. Download `https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar`
    into it and run `java -jar forge-1.20.1-47.4.28-installer.jar --installServer`.
 3. Put `packwiz-installer-bootstrap.jar` in the folder. In `user_jvm_args.txt` add `-Xmx8G` on its own line (the
-   file has no trailing newline). Ben's PC (16 GB) uses `-Xmx4G`.
+   file has no trailing newline). Ben's PC uses `-Xmx4G`.
 4. Create `start.bat`. If Java 17 is not first on PATH (Ben's PC), add the `set "PATH=..."` line so `run.bat` gets it:
    ```
    @echo off
@@ -50,7 +50,7 @@ GitHub caches `main` for a few minutes after a push. To test a commit at once, p
 - `server.properties`: `allow-flight=true` (jetpacks and dragons).
 - `config/simplebackups-common.toml`: `timer = 30`, `backupsToKeep = 40`. Backups go to `simplebackups/`,
   which Google Drive for desktop copies off the PC (Ben, 2026-11-07). Drive mirrors deletions, so that copy only
-  holds the newest 40; the full archive is `G:\My Drive\Minecraft\world-backups` (below).
+  holds the newest 40; nothing keeps a longer archive (Backups, below).
 
 ## Services on the PC (move every one when switching computers)
 Checklist for a new server computer; each line says where it lives and how to recreate it.
@@ -61,7 +61,7 @@ Checklist for a new server computer; each line says where it lives and how to re
    `java.exe` (Windows asks on first start).
 4. **Tailscale:** the server and web map are reached at the PC's Tailscale IP (kept in Ben's private
    machine notes: this repo is public). A new PC gets a new IP: update `config/bluemap/webserver.conf` `ip:` and those notes.
-5. **BlueMap web map:** server mod plus `config/bluemap/` (section above).
+5. **BlueMap web map:** server mod plus `config/bluemap/` (section below).
 6. **Backups:** Simple Backups (in the pack) writes `C:\MinecraftServer\simplebackups`; Google Drive for desktop
    backs that folder up. The scheduled task **"Minecraft backup archive"** (hourly copy of every zip to
    `G:\My Drive\Minecraft\world-backups`) was **deleted 2026-11-18** (Ben didn't want it; it also flashed a
@@ -70,6 +70,7 @@ Checklist for a new server computer; each line says where it lives and how to re
 7. **Timelapse renders (not scheduled):** `C:\MinecraftServer\timelapse\` (BlueMap 5.3 CLI, config, frames) and
    the venv `%USERPROFILE%\venvs\mc-timelapse` (Pillow). See `docs/timelapse.md`.
 8. **Clients:** Prism instance `BenAndSarah-1.20.1` with the packwiz pre-launch command (Prism client section).
+
 ## Web map (BlueMap, server only)
 - Open `http://desktop:8100` on any Tailscale device while the server runs.
   JourneyMap's own web map only runs inside a game client, so it is not used.

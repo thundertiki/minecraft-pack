@@ -2,3 +2,4 @@ docs/
 CLAUDE.md
 .gitignore
 .gitattributes
+.cfg-lint.toml
