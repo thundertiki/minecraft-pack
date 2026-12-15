@@ -5,7 +5,7 @@ description: Add Modrinth mods to the minecraft-pack packwiz pack on a computer 
 
 # Add mods to the pack (no packwiz)
 
-1. **Check first.** The mod must have a Forge 1.20.1 release (`CLAUDE.md` rules) and not be on the Dropped list in
+1. **Check first.** The mod must have a Forge 1.20.1 release (`AGENTS.md` rules) and not be on the Dropped list in
    `docs/modlist.md`. `git -C <repo> pull`.
 2. **Dry run:** `python -I .claude/skills/mc-add-mod/add_mods.py <repo> <slug> [<slug>@<version_id>] --dry`.
    It reads each jar's `META-INF/mods.toml` (Modrinth's dependency list misses some) and compares against jars in
