@@ -4,7 +4,9 @@ Target: Minecraft 1.20.1 on Forge, focused on Create (tech) and Alex's Mobs (cre
 Cobblemon. See `docs/design.md`. Must run on Ben's laptop (8 GB RAM total, so about 4 to 5 GB for the game) and
 his PC (which hosts the server).
 
-## Rules
+## How this repo works (description, not rules)
+The only rules are the hard lines in the global core (`../claude-config/global-core.md`). Everything here and in
+`docs/` is the current design, open to proposals.
 - The pack is a packwiz repo: mods are `.pw.toml` files, never jars. Add with `packwiz modrinth add <slug>`, or
   `packwiz curseforge add` only when a mod is not on Modrinth (no packwiz here: skill `mc-add-mod`). Packwiz pulls in
   required dependencies itself, except ones a mod declares only inside its jar: after adding mods, start the server
