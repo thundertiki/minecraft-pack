@@ -7,6 +7,7 @@ description: Add Modrinth mods to the minecraft-pack packwiz pack on a computer 
 
 1. **Check first.** The mod must have a Forge 1.20.1 release (`AGENTS.md` rules) and not be on the Dropped list in
    `docs/modlist.md`. `git -C <repo> pull`.
+Run steps 2 onward on the PC: the jar folders and the server are there.
 2. **Dry run:** `python -I .claude/skills/mc-add-mod/add_mods.py <repo> <slug> [<slug>@<version_id>] --dry`.
    It reads each jar's `META-INF/mods.toml` (Modrinth's dependency list misses some) and compares against jars in
    `C:\MinecraftServer\mods` and the Prism instance. `MISSING` = add that dependency too (find its slug), rerun.
