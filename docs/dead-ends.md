@@ -1,17 +1,9 @@
 # Dead ends (failed approaches; add one block each)
 
-- **GregTech New Horizons / GregTech packs:** GTNH is 1.7.10 and cannot run modern shaders or Sarah's mods. Monifactory
-  and Star Technology were dropped because Ben does not want a linear pack.
-- **Line A: 1.21.1 NeoForge + Cobblemon (not chosen, 2026-11-03):** Ben chose Create + Alex's Mobs instead, so one
-  creature mod. Cobblemon on 1.20.1 Forge stops at 1.5.2 (no riding, no Mega Showdown), so keeping Cobblemon would have
-  meant 1.21.1. On 1.21.1 there is no official Alex's Mobs on Modrinth (only unofficial ports `alexs-mobs-continued`
-  2.2.4 and `alexs-mobs-1.21.1` 1.22.17), Botania has no build, and Dragon Mounts Legacy, Ore Excavation and Create
-  Steam 'n Rails are missing. Verified versions for that line: Cobblemon 1.8.4, Create 6.0.10, Terralith 2.6.2,
-  Sodium 0.8.13, Iris 1.8.14-beta.1. Revisit if Ben wants Cobblemon later.
-- **Alex's Mobs and Cobblemon together:** too many creatures and an old crash report (Cobblemon 1.5 with Alex's Mobs);
-  Ben chose one.
-- **Quests and Above-and-Beyond-style tiers (dropped 2026-11-03):** Ben chose normal Create progression with no quests;
-  TFMG's steel and oil chains give the depth instead of KubeJS-locked machine tiers.
+- **GregTech New Horizons:** GTNH is 1.7.10 and cannot run modern shaders or 1.20.1 mods.
+- **Alex's Mobs and Cobblemon together:** old crash report with Cobblemon 1.5 + Alex's Mobs, and on 1.21.1 there is no
+  official Alex's Mobs on Modrinth (only unofficial ports) while Botania, Dragon Mounts Legacy, Ore Excavation and
+  Create Steam 'n Rails are missing.
 - **`packwiz modrinth add tectonic` picks 2.2.1 (a 1.19.3 multi-loader file):** add it by version id and keep it
   pinned (`packwiz pin tectonic`); unpin only to update by hand.
 - **Checking dependencies with the Modrinth API** (2026-11-03, confirmed): missed Architectury, Cloth Config and
