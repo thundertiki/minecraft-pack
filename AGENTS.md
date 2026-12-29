@@ -22,7 +22,7 @@ The only rules are the hard lines in the global core (`../agents/global-core.md`
 - `docs/design.md`: version choice, laptop/PC profiles, Alex's Mobs, progression.
 - `docs/modlist.md`: every candidate mod, slug, source, verified version, role, risk.
 - `docs/setup.md`: Prism client and PC server install.
-- `docs/next.md`: what is in flight. `docs/dead-ends.md`: what failed.
+- `docs/dead-ends.md`: what failed.
 
 ## Skills
 Prefix `mc-`. `mc-add-mod`: add Modrinth mods without packwiz (jar dependency check, index, server test).
